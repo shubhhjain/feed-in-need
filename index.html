@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mission Feed In Need — The 1 Billion Meals Challenge</title>
+<meta name="description" content="8 cents feeds a hungry child in India for a full school day. Mission Feed In Need is on a challenge to fund 1 Billion meals — 100 crore — for underprivileged children. Give today.">
+<meta name="theme-color" content="#FDFBF7">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mission Feed In Need — The 1 Billion Meals Challenge">
+<meta property="og:description" content="8 cents. One hot meal. One child who stays in school. Help us fund 1 Billion meals for underprivileged children in India.">
+<meta property="og:image" content="assets/img/hero-meal-line.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/premium.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='30' fill='%23F4820A'/><path d='M14 34h36a18 18 0 0 1-36 0z' fill='%23fff'/></svg>">
+</head>
+<body>
+
+<div class="scroll-bar"></div>
+
+<!-- ===== ambient film layers ===== -->
+<div class="fx-aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="fx-grid" aria-hidden="true"></div>
+<div class="fx-spot" aria-hidden="true"></div>
+<div class="fx-vignette" aria-hidden="true"></div>
+<div class="fx-grain" aria-hidden="true"></div>
+
+<!-- ===== reusable logo symbol ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="fg" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#D8600B"/>
+      <stop offset="50%" stop-color="#F4820A"/>
+      <stop offset="100%" stop-color="#FFC33D"/>
+    </linearGradient>
+    <symbol id="mark" viewBox="0 0 64 64">
+      <!-- rising sun / hope arc -->
+      <path d="M13 30a19 19 0 0 1 38 0" fill="none" stroke="url(#fg)" stroke-width="3.4" stroke-linecap="round" opacity=".38"/>
+      <path d="M20 27.5a12 12 0 0 1 24 0" fill="none" stroke="url(#fg)" stroke-width="3.4" stroke-linecap="round" opacity=".68"/>
+      <!-- the bowl (patra) -->
+      <path d="M8 35h48c0 12.7-10.7 21-24 21S8 47.7 8 35z" fill="url(#fg)"/>
+      <!-- base -->
+      <rect x="20" y="58" width="24" height="3.4" rx="1.7" fill="url(#fg)" opacity=".55"/>
+    </symbol>
+    <symbol id="tick" viewBox="0 0 20 20">
+      <circle cx="10" cy="10" r="9" fill="none" stroke="url(#fg)" stroke-width="1.6"/>
+      <path d="M6 10.2l2.8 2.8L14.2 7.4" fill="none" stroke="url(#fg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ============================================================
+     NAV
+     ============================================================ -->
+<header class="nav on-hero">
+  <div class="nav-in">
+    <a href="#top" class="brand" aria-label="Mission Feed In Need — home">
+      <svg><use href="#mark"/></svg>
+      <span class="brand-tx">
+        <b>Feed In Need</b>
+        <span>A Mission, Not A Charity</span>
+      </span>
+    </a>
+    <nav class="nav-links">
+      <a href="#reality">The Reality</a>
+      <a href="#engine">What 8 Cents Does</a>
+      <a href="#mission">The Challenge</a>
+      <a href="#model">How It Works</a>
+      <a href="#founders">Who We Are</a>
+    </nav>
+    <span class="nav-pill">$0.08 &nbsp;=&nbsp; 1 MEAL</span>
+    <a href="#give" class="btn btn-primary nav-cta">Feed a Child</a>
+    <button class="burger" aria-label="Menu"><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu">
+  <a href="#reality">The Reality</a>
+  <a href="#engine">What 8 Cents Does</a>
+  <a href="#mission">The Challenge</a>
+  <a href="#model">How It Works</a>
+  <a href="#founders">Who We Are</a>
+  <a href="#give" class="btn btn-primary btn-lg">Feed a Child</a>
+</div>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero" id="top">
+  <div class="hero-bg">
+    <img src="assets/img/hero-meal-line.jpg" alt="Schoolchildren seated in a row in front of hot meal trays">
+  </div>
+  <div class="hero-bloom" aria-hidden="true"></div>
+  <canvas class="hero-dust" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <div class="hero-pills">
+      <span class="pill on-dark"><i class="dot live"></i> The 1 Billion Meals Challenge is live</span>
+      <span class="pill on-dark">100% of your gift becomes food</span>
+    </div>
+
+    <h1 data-lines>Eight cents<br>changes<br><span class="grad">everything.</span></h1>
+
+    <p class="lede">
+      For <strong>$0.08</strong> — about seven Indian rupees — a hungry child gets a hot,
+      nutritious meal at school. Not a snack. A full plate. Every school day.
+      We are on a mission to fund <strong>one billion of them</strong>.
+    </p>
+
+    <div class="cta-row">
+      <a href="#give" class="btn btn-primary btn-lg">Feed children now &rarr;</a>
+      <a href="#engine" class="btn btn-ghost on-dark btn-lg">See what your gift does</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="hs">
+        <b>$<span data-count="0.08" data-dec="2">0.08</span></b>
+        <span>Cost of one meal</span>
+      </div>
+      <div class="hs">
+        <b><span data-count="1">0</span><span class="u">Billion</span></b>
+        <span>Meals we're chasing</span>
+      </div>
+      <div class="hs">
+        <b><span data-count="2.35" data-dec="2">0</span><span class="u">Million</span></b>
+        <span>Children fed daily today</span>
+      </div>
+      <div class="hs">
+        <b><span data-count="78">0</span></b>
+        <span>Industrial kitchens</span>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint"><span>Scroll</span><i></i></div>
+</section>
+
+<!-- ===== marquee ===== -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-t">
+    <span>$1 feeds 12 children</span><span>$10 = 125 meals</span><span>$100 = 1,250 meals</span>
+    <span>₹7 per meal</span><span>1 Billion Meals Challenge</span><span>100 Crore Meals</span>
+    <span>No child should learn on an empty stomach</span>
+    <span>$1 feeds 12 children</span><span>$10 = 125 meals</span><span>$100 = 1,250 meals</span>
+    <span>₹7 per meal</span><span>1 Billion Meals Challenge</span><span>100 Crore Meals</span>
+    <span>No child should learn on an empty stomach</span>
+  </div>
+</div>
+
+<!-- ============================================================
+     THE REALITY
+     ============================================================ -->
+<section class="sec" id="reality">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">The Reality</span>
+      <h2 data-lines>A child does not choose<br>between <span class="grad">food and school.</span></h2>
+      <p class="lede">
+        They choose food. Every time. In India, hunger is not just a nutrition problem —
+        it is the single largest reason a bright child walks out of a classroom and never
+        walks back in. Solve the meal, and you solve the dropout.
+      </p>
+    </div>
+
+    <div class="g3">
+      <div class="card stat rv" data-d="0">
+        <span class="lbl">Childhood hunger</span>
+        <b class="grad"><span data-count="1">0</span> in 3</b>
+        <p>Children under five in India are stunted — their bodies and brains permanently shaped by early malnutrition.</p>
+      </div>
+      <div class="card stat rv" data-d="90">
+        <span class="lbl">Classroom hunger</span>
+        <b class="grad"><span data-count="58">0</span>M+</b>
+        <p>Children worldwide still arrive at school hungry, unable to hold attention through a single lesson.</p>
+      </div>
+      <div class="card stat rv" data-d="180">
+        <span class="lbl">The lever</span>
+        <b class="grad">₹7</b>
+        <p>Eight cents. That is the entire cost of turning one hungry school day into a fed, focused one.</p>
+      </div>
+    </div>
+
+    <div class="quote rv">
+      A hungry child cannot learn. A fed child can become anything.
+      That is the whole idea — and it costs less than a stick of gum.
+      <cite>Mission Feed In Need</cite>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     THE 8-CENT ENGINE
+     ============================================================ -->
+<section class="sec tinted" id="engine">
+  <div class="wrap">
+    <div class="head center rv">
+      <span class="eyebrow">The Math of Generosity</span>
+      <h2 data-lines>Move the slider.<br>Watch <span class="grad">hunger disappear.</span></h2>
+      <p class="lede">
+        This is not an abstraction. Every dollar converts into a precise number of hot
+        meals on real steel plates, in real government schools, tomorrow morning.
+      </p>
+    </div>
+
+    <div class="engine rv">
+      <div class="engine-l">
+        <span class="eyebrow">Your gift</span>
+        <div class="amt-display">
+          <span class="cur">$</span><span class="val" id="eg-usd">100</span>
+        </div>
+        <div class="amt-inr" id="eg-inr">≈ <b>₹8,800</b> Indian Rupees</div>
+
+        <input type="range" id="give-range" aria-label="Choose your donation amount in US dollars">
+
+        <div class="chips">
+          <button class="chip" data-usd="10">$10</button>
+          <button class="chip" data-usd="50">$50</button>
+          <button class="chip" data-usd="100">$100</button>
+          <button class="chip" data-usd="500">$500</button>
+          <button class="chip" data-usd="1000">$1,000</button>
+          <button class="chip" data-usd="10000">$10,000</button>
+        </div>
+
+        <a href="#give" class="btn btn-primary btn-lg">Give this amount &rarr;</a>
+        <p class="engine-note">
+          Calculated at <strong>$0.08 (₹7) per meal</strong>. A child eats one school meal a day
+          across roughly 220 school days a year — which is how a single gift turns into
+          whole years of a child's education.
+        </p>
+      </div>
+
+      <div class="engine-r">
+        <span class="eyebrow on-dark">That becomes</span>
+        <div class="readout">
+          <span class="n odo" id="eg-meals">1,250</span>
+          <span class="k">Hot meals served</span>
+        </div>
+        <div class="readout-sub">
+          <div>
+            <b class="odo" id="eg-kids">6</b>
+            <span>Children fed for a full school year</span>
+          </div>
+          <div>
+            <b class="odo" id="eg-days">1,250</b>
+            <span>School days of full attention</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     THE PLATE SEQUENCE — one plate becomes a billion
+     ============================================================ -->
+<section class="seq" aria-label="One plate becomes one billion">
+  <div class="seq-track" id="seq-track">
+    <div class="seq-stick">
+      <canvas class="seq-canvas" id="seq-canvas" aria-hidden="true"></canvas>
+      <div class="seq-glow" aria-hidden="true"></div>
+      <div class="seq-ui">
+        <div class="seq-eyebrow">Watch what a gift becomes</div>
+        <div class="seq-amt" id="seq-amt"><span class="c">$</span>0.08</div>
+        <div class="seq-meals" id="seq-meals">1 hot meal</div>
+        <p class="seq-cap" id="seq-cap">This is one meal. Seven rupees. Eight cents. Hot rice, dal and a vegetable, on a steel plate, at noon.</p>
+      </div>
+      <div class="seq-rail" id="seq-rail" aria-hidden="true">
+        <i class="on"></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     THE 1 BILLION MEALS CHALLENGE
+     ============================================================ -->
+<section class="sec billion" id="mission">
+  <div class="vbg" aria-hidden="true"><video data-src="assets/video/journey.mp4" muted loop playsinline preload="none"></video><img class="vposter" src="assets/img/poster-journey.jpg" alt=""></div>
+  <canvas class="embers" aria-hidden="true"></canvas>
+  <div class="wrap center">
+    <span class="eyebrow on-dark rv">The Mission</span>
+    <div class="big-num rv" data-d="60">1,000,000,000</div>
+    <div class="big-sub rv" data-d="120">The 1 Billion Meals Challenge</div>
+    <p class="lede rv" data-d="180" style="max-width:64ch;margin-inline:auto">
+      One hundred crore hot meals for underprivileged children in India.
+      Not a slogan — a countable, auditable, plate-by-plate target.
+      Every gift moves this number, and every meal is traceable to a school,
+      a kitchen and a date.
+    </p>
+
+    <div class="milestones">
+      <div class="ms rv" data-d="0">
+        <div class="p">Phase 01</div>
+        <b>10 Million</b>
+        <span>Prove the engine. One crore meals funded through a live, public counter.</span>
+      </div>
+      <div class="ms rv" data-d="80">
+        <div class="p">Phase 02</div>
+        <b>100 Million</b>
+        <span>Scale the givers. Corporate CSR, diaspora giving and monthly circles.</span>
+      </div>
+      <div class="ms rv" data-d="160">
+        <div class="p">Phase 03</div>
+        <b>500 Million</b>
+        <span>Fund new kitchens in the districts with the deepest classroom hunger.</span>
+      </div>
+      <div class="ms rv" data-d="240">
+        <div class="p">Phase 04</div>
+        <b>1 Billion</b>
+        <span>100 crore meals. A generation of Indian children who never learned hungry.</span>
+      </div>
+    </div>
+
+    <div class="cta-row rv" data-d="300" style="margin-top:clamp(40px,5vw,60px)">
+      <a href="#give" class="btn btn-primary btn-lg">Add your meals to the count &rarr;</a>
+      <a href="#model" class="btn btn-ghost on-dark btn-lg">How the money moves</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     HOW IT WORKS
+     ============================================================ -->
+<section class="sec tinted" id="model">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">How It Works</span>
+      <h2 data-lines>Built like a business.<br>Run like a <span class="grad">promise.</span></h2>
+      <p class="lede">
+        We do not build parallel infrastructure. We fund the most efficient
+        school-meal machine that has ever existed in India — and we hold it to
+        a number the whole world can watch.
+      </p>
+    </div>
+
+    <div class="steps">
+      <div class="step rv" data-d="0">
+        <h3>You give</h3>
+        <p>In dollars or rupees, once or monthly. Instantly converted into a precise meal count you can see.</p>
+      </div>
+      <div class="step rv" data-d="80">
+        <h3>We route it</h3>
+        <p>Funds are forwarded in full to India's largest school-meal kitchen network — no middle layer, no dilution.</p>
+      </div>
+      <div class="step rv" data-d="160">
+        <h3>Kitchens cook</h3>
+        <p>ISO-certified industrial kitchens prepare hot, balanced meals before dawn, at a scale nothing else matches.</p>
+      </div>
+      <div class="step rv" data-d="240">
+        <h3>Children eat</h3>
+        <p>Insulated vehicles deliver to government schools by lunch. Every plate is logged, audited and counted.</p>
+      </div>
+    </div>
+
+    <div class="split rv" style="margin-top:clamp(56px,7vw,92px)">
+      <div>
+        <span class="eyebrow">The Delivery Engine</span>
+        <h2 style="margin-bottom:1.1rem" data-lines>The largest school-meal<br>operation on earth.</h2>
+        <p class="lede">
+          Rather than reinvent it, we fund it. Our implementation partner already runs the
+          world's biggest NGO school-feeding programme — a machine with two decades of
+          audited delivery behind it.
+        </p>
+        <ul class="ticks">
+          <li><svg width="20" height="20"><use href="#tick"/></svg><span><strong>5 billion meals</strong> already served since the year 2000.</span></li>
+          <li><svg width="20" height="20"><use href="#tick"/></svg><span><strong>2.35 million children</strong> fed every single school day.</span></li>
+          <li><svg width="20" height="20"><use href="#tick"/></svg><span><strong>78 kitchen locations</strong> across 16 states and 3 union territories.</span></li>
+          <li><svg width="20" height="20"><use href="#tick"/></svg><span><strong>25,768 schools</strong> and anganwadis reached daily.</span></li>
+          <li><svg width="20" height="20"><use href="#tick"/></svg><span><strong>55 kitchens</strong> certified to ISO 22000:2018 food-safety standard.</span></li>
+        </ul>
+      </div>
+      <div class="split-img wipe">
+        <img src="assets/img/children-ground-meal.jpg" alt="Children eating a hot midday meal together at school">
+        <span class="img-tag">Lunch, delivered hot, every school day</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     WHY IT WORKS
+     ============================================================ -->
+<section class="sec">
+  <div class="wrap">
+    <div class="split rev rv">
+      <div class="split-img wipe">
+        <img src="assets/img/girl-classroom.jpg" alt="A schoolgirl in class, fed and focused">
+        <span class="img-tag">Fed at noon. Present all afternoon.</span>
+      </div>
+      <div>
+        <span class="eyebrow">The Compounding Return</span>
+        <h2 style="margin-bottom:1.1rem" data-lines>A meal is the cheapest<br>education <span class="grad">subsidy on earth.</span></h2>
+        <p class="lede">
+          Feeding a child at school does not just end hunger for a day. It is the single
+          highest-leverage intervention we know of — one plate pulls four levers at once.
+        </p>
+        <ul class="ticks">
+          <li><svg width="20" height="20"><use href="#tick"/></svg><span><strong>Enrolment rises.</strong> A guaranteed meal is the reason families send children to school at all.</span></li>
+          <li><svg width="20" height="20"><use href="#tick"/></svg><span><strong>Attendance holds.</strong> Children stay through the full day instead of leaving to find food.</span></li>
+          <li><svg width="20" height="20"><use href="#tick"/></svg><span><strong>Learning improves.</strong> Attention, memory and test scores all climb on a full stomach.</span></li>
+          <li><svg width="20" height="20"><use href="#tick"/></svg><span><strong>Girls stay longer.</strong> School meals measurably delay dropout and early marriage.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     THE CHILDREN
+     ============================================================ -->
+<section class="sec tinted">
+  <div class="wrap">
+    <div class="head center rv">
+      <span class="eyebrow">Who You Are Feeding</span>
+      <h2 data-lines>Not statistics.<br><span class="grad">Ambitions.</span></h2>
+      <p class="lede">
+        Every number on this page is made of children with plans. A meal is simply
+        what keeps those plans alive long enough to happen.
+      </p>
+    </div>
+
+    <div class="kids">
+      <div class="kid rv" data-d="0">
+        <div class="kid-img"><img src="assets/img/child-harsh.jpg" alt="Harsh, a schoolboy"></div>
+        <div class="kid-b">
+          <b>Harsh</b>
+          <span class="becoming"><span class="now">Class 7 &middot; Panvel</span><span class="then">Future IAS Officer</span></span>
+          <p>A seventh-grader who has decided he will fix his district's drinking-water problem himself. He gets his hot meal at noon and goes straight back to studying.</p>
+        </div>
+      </div>
+      <div class="kid rv" data-d="90">
+        <div class="kid-img"><img src="assets/img/child-anushka.jpg" alt="Anushka, a schoolgirl"></div>
+        <div class="kid-b">
+          <b>Anushka</b>
+          <span class="becoming"><span class="now">Age 12 &middot; Her village</span><span class="then">Future English Teacher</span></span>
+          <p>Twelve years old, and already clear that her village needs an English teacher. She intends to be the one who comes back and stays.</p>
+        </div>
+      </div>
+      <div class="kid rv" data-d="180">
+        <div class="kid-img"><img src="assets/img/child-shayan.jpg" alt="Shayan, a schoolboy"></div>
+        <div class="kid-b">
+          <b>Shayan</b>
+          <span class="becoming"><span class="now">Class 7 &middot; Karnataka</span><span class="then">Future Police Officer</span></span>
+          <p>He lost more than most children should, and turned it into a plan to protect other people. School is how he gets there. Lunch is how he gets through school.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOUNDERS
+     ============================================================ -->
+<section class="sec" id="founders">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">Who We Are</span>
+      <h2 data-lines>This is not a charity.<br>It is a <span class="grad">mission.</span></h2>
+      <p class="lede">
+        Mission Feed In Need was started on a simple conviction: that the most
+        obscene gap in the modern world is the distance between eight cents and
+        a hungry child. We exist to close it — at the scale of a billion plates.
+      </p>
+    </div>
+
+    <div class="fpair">
+      <div class="fportrait">
+        <img src="assets/img/sneh.jpg" alt="Sneh Desai on stage wearing a Be The Change shirt">
+        <div class="cap"><b>Sneh Desai</b><span>Founder</span></div>
+      </div>
+      <div class="fportrait">
+        <img src="assets/img/shivangi.jpg" alt="Shivangi Desai speaking on stage">
+        <div class="cap"><b>Shivangi Desai</b><span>Co-Founder</span></div>
+      </div>
+    </div>
+
+    <div class="fnote">
+      <p class="rv">Sneh has spent his career in front of rooms — teaching entrepreneurs to build
+      things that scale. Mission Feed In Need is that same discipline pointed at the one problem
+      that should already be solved: a child, in a classroom, hungry.</p>
+      <p class="rv" data-d="90">Shivangi is a wellness coach and educator. She leads the mission's
+      outreach — making sure the promise made on this page is the promise kept on the plate,
+      in the school, on the day.</p>
+    </div>
+
+    <div class="quote rv">
+      We built businesses to prove we could. We built this to prove it was worth it.
+      <cite>Sneh &amp; Shivangi Desai</cite>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     THE MOVEMENT
+     ============================================================ -->
+<section class="movement">
+  <div class="movement-bg">
+    <img src="assets/img/movement-highfive.jpg" alt="Sneh Desai reaching down to a packed auditorium of raised hands">
+  </div>
+  <div class="wrap">
+    <span class="eyebrow on-dark rv">This Is Not A Campaign</span>
+    <h2 class="rv" data-d="60" data-lines>A room full of people<br>already decided.</h2>
+    <p class="lede rv" data-d="120" style="margin-top:1.2rem">
+      Thousands of hands go up in rooms like this every month. The only question
+      left is what all those hands are pointed at. We have decided: one billion meals,
+      eight cents at a time, until no child in India learns hungry.
+    </p>
+    <div class="cta-row rv" data-d="180" style="margin-top:2rem">
+      <a href="#give" class="btn btn-primary btn-lg">Put your hand up &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     GALLERY
+     ============================================================ -->
+<section class="sec-sm">
+  <div class="wrap">
+    <div class="gal rv">
+      <figure class="w2 h2 wipe"><img src="assets/img/shivangi-stage.jpg" alt="Shivangi Desai on stage before a full auditorium"></figure>
+      <figure class="wipe"><img src="assets/img/girls-eating.jpg" alt="A young girl eating her school meal"></figure>
+      <figure class="wipe"><img src="assets/img/girl-thali.jpg" alt="A girl with a full thali of rice and dal"></figure>
+      <figure class="w2 wipe"><img src="assets/img/children-ground-meal.jpg" alt="Children sharing a midday meal"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     GIVE
+     ============================================================ -->
+<section class="sec dark" id="give">
+  <canvas class="embers" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="head center rv">
+      <span class="eyebrow on-dark">Give</span>
+      <h2 data-lines>Choose how many children<br>eat <span class="grad">tomorrow.</span></h2>
+      <p class="lede">
+        Scan to give from anywhere in India, or pick a tier below.
+        Every amount is shown in US dollars first, because eight cents
+        should shock everyone equally.
+      </p>
+    </div>
+
+    <div class="give-grid">
+      <div class="tiers rv">
+        <button class="tier">
+          <span class="usd">$10</span>
+          <span class="inr">≈ ₹880</span>
+          <div class="meals"><b>125 meals</b><span>Hot plates served</span></div>
+        </button>
+        <button class="tier">
+          <span class="usd">$50</span>
+          <span class="inr">≈ ₹4,400</span>
+          <div class="meals"><b>625 meals</b><span>Hot plates served</span></div>
+        </button>
+        <button class="tier">
+          <span class="flag">Most chosen</span>
+          <span class="usd">$100</span>
+          <span class="inr">≈ ₹8,800</span>
+          <div class="meals"><b>1,250 meals</b><span>Nearly 6 children for a full school year</span></div>
+        </button>
+        <button class="tier">
+          <span class="usd">$500</span>
+          <span class="inr">≈ ₹44,000</span>
+          <div class="meals"><b>6,250 meals</b><span>An entire school, fed for weeks</span></div>
+        </button>
+        <button class="tier">
+          <span class="usd">$1,000</span>
+          <span class="inr">≈ ₹88,000</span>
+          <div class="meals"><b>12,500 meals</b><span>57 children fed for a full school year</span></div>
+        </button>
+        <button class="tier">
+          <span class="flag">Founders' Circle</span>
+          <span class="usd">$10,000</span>
+          <span class="inr">≈ ₹8,80,000</span>
+          <div class="meals"><b>125,000 meals</b><span>A whole district's classroom hunger, gone</span></div>
+        </button>
+      </div>
+
+      <div class="qr-card rv" data-d="120">
+        <div class="qr-box">
+          <img src="assets/img/donate-qr.png" alt="Donation QR code" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+          <div class="qr-ph" style="display:none">
+            <b>QR code goes here</b>
+            <span>Drop <code>donate-qr.png</code> into <code>/assets/img/</code> and it appears automatically.</span>
+          </div>
+        </div>
+        <h3>Scan &amp; feed instantly</h3>
+        <p>Any UPI app. Any amount. 100% of it becomes food on a child's plate.</p>
+        <a href="#" class="btn btn-primary btn-lg" style="width:100%">Give online &rarr;</a>
+        <div class="pay-row">
+          <span>UPI</span><span>Cards</span><span>Net Banking</span><span>Wire</span>
+        </div>
+        <p class="tiny" style="margin-top:1.3rem;color:rgba(246,241,232,.42)">
+          Donations are forwarded in full to our implementing kitchen partner in India.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CSR / PARTNER
+     ============================================================ -->
+<section class="sec tinted">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">Partner With Us</span>
+      <h2 data-lines>Corporates, foundations<br>and <span class="grad">people with reach.</span></h2>
+      <p class="lede">
+        A billion meals will not be funded eight cents at a time alone.
+        There are three ways to move this number in orders of magnitude.
+      </p>
+    </div>
+
+    <div class="csr">
+      <div class="card rv" data-d="0">
+        <div class="ic"><svg width="22" height="22"><use href="#tick"/></svg></div>
+        <h3>CSR Partnership</h3>
+        <p>Direct your mandated CSR spend into a fully auditable, per-meal-costed programme with school-level reporting. Every rupee is traceable to a plate.</p>
+      </div>
+      <div class="card rv" data-d="90">
+        <div class="ic"><svg width="22" height="22"><use href="#tick"/></svg></div>
+        <h3>Sponsor a School</h3>
+        <p>Adopt a single government school and feed every child in it, every school day, for a full academic year. You get the name, the numbers and the photos.</p>
+      </div>
+      <div class="card rv" data-d="180">
+        <div class="ic"><svg width="22" height="22"><use href="#tick"/></svg></div>
+        <h3>Fund a Kitchen</h3>
+        <p>The highest-leverage gift there is. One industrial kitchen feeds tens of thousands of children daily — for decades after it is built.</p>
+      </div>
+    </div>
+
+    <div class="cta-row rv" style="margin-top:clamp(38px,4vw,54px)">
+      <a href="#give" class="btn btn-primary btn-lg">Start a partnership &rarr;</a>
+      <a href="mailto:hello@feedinneed.org" class="btn btn-ghost btn-lg">Talk to the founders</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FAQ
+     ============================================================ -->
+<section class="sec">
+  <div class="wrap">
+    <div class="head center rv">
+      <span class="eyebrow">Questions</span>
+      <h2 data-lines>Everything you'd want<br>to ask before <span class="grad">giving.</span></h2>
+    </div>
+
+    <div class="faq rv">
+      <div class="q">
+        <button>Is a meal really only 8 cents? <span class="ic"></span></button>
+        <div class="a"><p>Yes — and it is only possible because of extreme scale. Meals are cooked in industrial kitchens producing up to 100,000 plates a day, using bulk procurement, automated cooking lines and steam energy from agricultural waste. That engineering is what drives the cost of a hot, balanced meal down to roughly ₹7, or about $0.08.</p></div>
+      </div>
+      <div class="q">
+        <button>Where does my money actually go? <span class="ic"></span></button>
+        <div class="a"><p>Funds raised by Mission Feed In Need are forwarded to our implementing partner — India's largest school-meal kitchen network — which cooks and delivers the meals. We do not run a parallel operation, because building a second-best kitchen system would waste your money. We raise, we route, we report.</p></div>
+      </div>
+      <div class="q">
+        <button>What does the child actually eat? <span class="ic"></span></button>
+        <div class="a"><p>A hot, freshly cooked, regionally appropriate meal — typically rice or roti, dal or sambar, and a vegetable — designed to meet a defined share of a growing child's daily calorie and protein requirement. It is cooked that morning and delivered in insulated containers so it arrives hot.</p></div>
+      </div>
+      <div class="q">
+        <button>Can I give in US dollars from outside India? <span class="ic"></span></button>
+        <div class="a"><p>Yes. Dollar giving is central to this mission — the exchange rate is precisely why a modest gift abroad becomes an extraordinary number of meals in India. A $100 gift in New York or Dubai becomes 1,250 hot meals in an Indian classroom.</p></div>
+      </div>
+      <div class="q">
+        <button>Why one billion? Isn't that unrealistic? <span class="ic"></span></button>
+        <div class="a"><p>It is deliberately audacious, and it is arithmetically reachable. The kitchen network we fund has already served five billion meals. One billion additional meals is not a fantasy — it is a fundraising target with an existing delivery machine waiting on the other side of it.</p></div>
+      </div>
+      <div class="q">
+        <button>How do I know the meals were served? <span class="ic"></span></button>
+        <div class="a"><p>Meal delivery is logged at school level and independently audited. As the challenge scales, the counter on this page is updated against those reported figures — so the number you see is the number that was actually eaten.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FINAL
+     ============================================================ -->
+<section class="sec final">
+  <div class="vbg" aria-hidden="true"><video data-src="assets/video/light.mp4" muted loop playsinline preload="none"></video><img class="vposter" src="assets/img/poster-light.jpg" alt=""></div>
+  <canvas class="embers" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <span class="eyebrow on-dark rv">One Last Thing</span>
+    <h2 class="rv" data-d="60" data-lines>You will spend more<br>than <span class="grad">eight cents</span><br>in the next minute.</h2>
+    <p class="lede rv" data-d="120" style="max-width:56ch;margin:0 auto 2.4rem">
+      Somewhere in India, a child is deciding whether to sit through the afternoon
+      or go look for food. That decision costs $0.08 to change.
+      Make it now.
+    </p>
+    <div class="cta-row rv" data-d="180">
+      <a href="#give" class="btn btn-primary btn-lg">Feed children today &rarr;</a>
+      <a href="#engine" class="btn btn-ghost on-dark btn-lg">See the math again</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a href="#top" class="brand">
+          <svg><use href="#mark"/></svg>
+          <span class="brand-tx"><b>Feed In Need</b><span>A Mission, Not A Charity</span></span>
+        </a>
+        <p>The 1 Billion Meals Challenge — one hundred crore hot meals for underprivileged children in India, at eight cents a plate.</p>
+      </div>
+      <div>
+        <h4>Mission</h4>
+        <ul>
+          <li><a href="#reality">The Reality</a></li>
+          <li><a href="#mission">1 Billion Challenge</a></li>
+          <li><a href="#model">How It Works</a></li>
+          <li><a href="#founders">Who We Are</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Give</h4>
+        <ul>
+          <li><a href="#give">Donate Now</a></li>
+          <li><a href="#give">Sponsor a School</a></li>
+          <li><a href="#give">Fund a Kitchen</a></li>
+          <li><a href="#give">CSR Partnership</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@feedinneed.org">hello@feedinneed.org</a></li>
+          <li><a href="#give">Corporate enquiries</a></li>
+          <li><a href="#give">Media &amp; press</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>&copy; <span data-year></span> Mission Feed In Need. All rights reserved.</span>
+      <span>₹7 &nbsp;·&nbsp; $0.08 &nbsp;·&nbsp; One meal. One child. One school day.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/motion.js"></script>
+</body>
+</html>
